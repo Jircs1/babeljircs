@@ -4,8 +4,8 @@
   "description": "Shared fixtures for testing @babel/eslint-* packages",
   "private": true,
   "dependencies": {
-    "@babel/core": "workspace:^",
-    "@babel/eslint-parser": "workspace:^",
+    "@babel/core": "7.26.10",
+    "@babel/eslint-parser": "7.11.0",
     "@babel/plugin-proposal-decorators": "workspace:^",
     "@babel/plugin-proposal-do-expressions": "workspace:^",
     "@babel/plugin-proposal-explicit-resource-management": "workspace:^",
@@ -13,10 +13,10 @@
     "@babel/plugin-syntax-export-default-from": "workspace:^",
     "@babel/plugin-transform-class-properties": "workspace:^",
     "@babel/plugin-transform-private-methods": "workspace:^",
-    "@babel/preset-env": "workspace:^",
+    "@babel/preset-env": "7.0.0",
     "@babel/preset-flow": "workspace:^",
     "@babel/preset-react": "workspace:^",
-    "eslint": "^8.22.0"
+    "eslint": "^9.15.0"
   },
   "type": "commonjs"
 }
